@@ -1,4 +1,5 @@
 * ancilla - female slave
+* chorus - chorus
 * filius - son
 * filia - daughter
 * senex - old man
