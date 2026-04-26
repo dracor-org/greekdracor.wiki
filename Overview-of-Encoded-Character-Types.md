@@ -8,4 +8,5 @@
 * rex - king
 * senex - old man
 * servus - male slave
+* vates - seer
 * uxor - wife
