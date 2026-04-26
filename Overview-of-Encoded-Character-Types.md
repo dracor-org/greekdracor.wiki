@@ -5,6 +5,7 @@
 * deus - god
 * filius - son
 * filia - daughter
+* heros - heros
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * rex - king
