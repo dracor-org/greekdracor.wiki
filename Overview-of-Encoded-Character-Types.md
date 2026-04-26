@@ -3,7 +3,7 @@
 * filius - son
 * filia - daughter
 * nuntius - male messenger
-* nutrix - female nurse
+* nutrix - female nurse (often a slave)
 * senex - old man
 * servus - male slave
 * uxor - wife
