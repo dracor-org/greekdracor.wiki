@@ -1,6 +1,8 @@
 * ancilla - female slave
 * chorus - chorus
 * custos - male guard
+* dea - goddess
+* deus - god
 * filius - son
 * filia - daughter
 * nuntius - male messenger
