@@ -8,6 +8,7 @@
 * heros - heros
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
+* paedagogus - male pedagogue (often a slave)
 * rex - king
 * sacerdos - male/female priest
 * senex - old man
