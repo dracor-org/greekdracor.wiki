@@ -9,6 +9,7 @@
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * rex - king
+* sacerdos - male/female priest
 * senex - old man
 * servus - male slave
 * vates - seer
