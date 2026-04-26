@@ -7,6 +7,7 @@
 * filia - daughter
 * frater - brother
 * heros - heros
+* mercator - merchant
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * paedagogus - male pedagogue (often a slave)
