@@ -12,5 +12,6 @@
 * sacerdos - male/female priest
 * senex - old man
 * servus - male slave
+* soror - sister
 * vates - seer
 * uxor - wife
