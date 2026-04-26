@@ -11,8 +11,9 @@
 * mercator - merchant
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
+* nympha - nymph
 * paedagogus - male pedagogue (often a slave)
-* peregrinus - stranger
+* peregrinus - male stranger
 * rex - king
 * sacerdos - male/female priest
 * semichorus - semi-chorus
