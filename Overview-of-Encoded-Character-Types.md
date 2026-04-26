@@ -12,7 +12,6 @@
 * paedagogus - male pedagogue (often a slave)
 * rex - king
 * sacerdos - male/female priest
-* semi-chorus - semi-chorus
 * senex - old man
 * servus - male slave
 * soror - sister
