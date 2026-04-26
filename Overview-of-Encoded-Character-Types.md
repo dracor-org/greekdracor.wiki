@@ -3,6 +3,7 @@
 * custos - male guard
 * dea - goddess
 * deus - god
+* exul - banned person
 * filius - son
 * filia - daughter
 * frater - brother
