@@ -16,6 +16,7 @@
 * peregrinus - male stranger
 * rex - king
 * sacerdos - male/female priest
+* satyrus - satyr
 * semichorus - semi-chorus
 * senex - old man
 * servus - male slave
