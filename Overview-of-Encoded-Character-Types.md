@@ -16,6 +16,7 @@
 * paedagogus - male pedagogue (often a slave)
 * pater - father
 * peregrinus - male stranger
+* praeco - herald
 * rex - king
 * sacerdos - male/female priest
 * satyrus - satyr
