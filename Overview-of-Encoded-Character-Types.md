@@ -1,4 +1,5 @@
 * ancilla - female slave
+* captiva - female captive
 * chorus - chorus
 * custos - male guard
 * dea - goddess (including nymphs)
