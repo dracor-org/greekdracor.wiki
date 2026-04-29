@@ -23,4 +23,5 @@
 * servus - male slave
 * soror - sister
 * vates - seer
+* virgo - young girl/woman
 * uxor - wife
