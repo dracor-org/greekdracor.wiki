@@ -1,18 +1,19 @@
 * ancilla - female slave
 * chorus - chorus
 * custos - male guard
-* dea - goddess
+* dea - goddess (including nymphs)
 * deus - god
 * exul - banned person
 * filius - son
 * filia - daughter
 * frater - brother
 * heros - heros
+* mater - mother
 * mercator - merchant
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
-* nympha - nymph
 * paedagogus - male pedagogue (often a slave)
+* pater - father
 * peregrinus - male stranger
 * rex - king
 * sacerdos - male/female priest
