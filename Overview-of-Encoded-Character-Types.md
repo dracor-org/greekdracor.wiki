@@ -1,3 +1,4 @@
+* amicus - male friend
 * ancilla - female slave
 * captiva - female captive
 * chorus - chorus
