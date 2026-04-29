@@ -10,6 +10,7 @@
 * heros - heros
 * mater - mother
 * mercator - merchant
+* nauta - sailor
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * paedagogus - male pedagogue (often a slave)
