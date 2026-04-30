@@ -1,6 +1,6 @@
-We have encoded the different relations between characters based on the model introduced by Nathalie Wiedmer et al. (2020) for GerDraCor. The encoded information may be assessed through digital methods.
+We encode the different relations between characters based on the model introduced by Nathalie Wiedmer et al. (2020) for GerDraCor. The encoded information may be assessed through digital methods. Note that we only encode ralations that are present in the dramatic text.
 
-We have encoded the following relations: 
+We encode the following relations: 
 
 | Relation label | Directed/Undirected | Description |
 | ----- | ----- | ------ |
