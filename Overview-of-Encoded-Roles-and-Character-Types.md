@@ -19,6 +19,7 @@
 * pater - father
 * peregrinus - male stranger
 * praeco - herald
+* regina - queen
 * rex - king
 * sacerdos - male/female priest
 * satyrus - satyr
