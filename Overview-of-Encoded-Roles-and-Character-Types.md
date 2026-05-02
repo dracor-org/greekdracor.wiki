@@ -33,5 +33,6 @@
 * soror - sister
 * sycophanta - denouncer
 * vates - seer
+* venditor - seller
 * virgo - young girl/woman
 * uxor - wife
