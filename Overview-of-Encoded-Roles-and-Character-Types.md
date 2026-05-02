@@ -5,7 +5,8 @@
 * custos - male guard
 * dea - goddess (including nymphs)
 * deus - god
-* discipulus - pupil
+* didascalus - male teacher
+* discipulus - male pupil
 * dominus - master (of slaves)
 * dux - general
 * eques - knight
