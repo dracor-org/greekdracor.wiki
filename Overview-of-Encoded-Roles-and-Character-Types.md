@@ -11,6 +11,7 @@
 * filia - daughter
 * frater - brother
 * heros - heros
+* legatus - ambassador
 * mater - mother
 * mercator - merchant
 * nauta - sailor
