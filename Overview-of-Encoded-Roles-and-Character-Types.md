@@ -14,7 +14,7 @@
 * heros - heros
 * legatus - ambassador
 * mater - mother
-* mercator - merchant
+* mercator - merchant (including sellers)
 * nauta - sailor
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
@@ -34,6 +34,5 @@
 * soror - sister
 * sycophanta - denouncer
 * vates - seer
-* venditor - seller
 * virgo - young girl/woman
 * uxor - wife
