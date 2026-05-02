@@ -21,6 +21,7 @@
 * paedagogus - male pedagogue (often a slave)
 * pater - father
 * peregrinus - male stranger
+* plebs - people
 * poeta - poet/playwright
 * praeco - herald
 * regina - queen
