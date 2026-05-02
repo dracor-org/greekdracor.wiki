@@ -1,3 +1,4 @@
+* accusator - accuser
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
