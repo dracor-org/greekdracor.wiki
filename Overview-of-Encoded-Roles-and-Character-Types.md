@@ -21,6 +21,7 @@
 * praeco - herald
 * regina - queen
 * rex - king
+* rusticus - farmer
 * sacerdos - male/female priest
 * satyrus - satyr
 * semichorus - semi-chorus
