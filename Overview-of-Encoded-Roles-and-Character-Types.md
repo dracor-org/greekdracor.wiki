@@ -39,6 +39,7 @@
 * servus - male slave
 * soror - sister
 * sycophanta - denouncer
+* testis - witness
 * vates - seer
 * virgo - young girl/woman
 * uxor - wife
