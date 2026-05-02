@@ -1,3 +1,4 @@
+* allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
 * captiva - female captive
