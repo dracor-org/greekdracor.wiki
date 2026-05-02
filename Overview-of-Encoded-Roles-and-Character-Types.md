@@ -5,6 +5,7 @@
 * custos - male guard
 * dea - goddess (including nymphs)
 * deus - god
+* dux - general
 * exul - banned person
 * filius - son
 * filia - daughter
