@@ -6,6 +6,7 @@
 * dea - goddess (including nymphs)
 * deus - god
 * dux - general
+* eques - knight
 * exul - banned person
 * filius - son
 * filia - daughter
