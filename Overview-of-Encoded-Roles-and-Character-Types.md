@@ -29,6 +29,7 @@
 * senex - old man
 * servus - male slave
 * soror - sister
+* sycophanta - denouncer
 * vates - seer
 * virgo - young girl/woman
 * uxor - wife
