@@ -5,6 +5,7 @@
 * custos - male guard
 * dea - goddess (including nymphs)
 * deus - god
+* dominus - master (of slaves)
 * dux - general
 * eques - knight
 * exul - banned person
