@@ -24,6 +24,7 @@
 * frater - brother
 * heros - heros
 * legatus - male ambassador
+* magistratus - male magistrate
 * maritus - husband
 * mater - mother
 * mathematicus - male mathematician
