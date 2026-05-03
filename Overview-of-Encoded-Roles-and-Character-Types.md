@@ -44,6 +44,7 @@
 * senex - old man
 * servus - male slave
 * soror - sister
+* speculator - scout
 * sycophanta - male denouncer
 * testis - male/female witness
 * vates - male/female seer or diviner
