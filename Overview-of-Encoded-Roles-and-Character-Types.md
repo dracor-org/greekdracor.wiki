@@ -16,6 +16,7 @@
 * dux - male general
 * eques - male knight
 * exul - banned person
+* faber - craftsman
 * filius - son
 * filia - daughter
 * frater - brother
