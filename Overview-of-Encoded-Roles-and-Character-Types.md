@@ -3,6 +3,7 @@
 * amicus - male friend
 * ancilla - female slave
 * atheniensis - male Athenian
+* avis - bird
 * canis - dog
 * captiva - female captive
 * chorus - chorus
