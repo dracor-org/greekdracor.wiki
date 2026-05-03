@@ -54,5 +54,6 @@
 * vates - male/female seer or diviner
 * venditrix - female vendor
 * vinitor - male vine dresser
+* vir - man
 * virgo - young girl/woman
 * uxor - wife
