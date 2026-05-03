@@ -2,6 +2,7 @@
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
+* anus - old woman
 * atheniensis - male Athenian
 * avis - bird
 * canis - dog
