@@ -24,7 +24,7 @@
 * filia - daughter
 * frater - brother
 * heros - heros
-* iudex - judge
+* inferus - a person with a function in the underworld, such as Charon or Aeacus
 * legatus - male ambassador
 * magistratus - male magistrate
 * maritus - husband
