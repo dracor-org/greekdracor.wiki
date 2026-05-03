@@ -39,6 +39,7 @@
 * peregrinus - male stranger
 * poeta - poet/playwright
 * praeco - male/female herald
+* rana - frog
 * regina - queen
 * rex - king
 * rusticus - male farmer
