@@ -1,47 +1,49 @@
-* accusator - accuser
+* accusator - male accuser
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
 * canis - dog
 * captiva - female captive
 * chorus - chorus
-* creditor - creditor
-* custos - male guard
+* creditor - male creditor
+* custos - male/female guard
 * dea - goddess (including nymphs)
 * deus - god
 * didascalus - male teacher
 * discipulus - male pupil
-* dominus - master (of slaves)
-* dux - general
-* eques - knight
+* domina - female master (of slaves)
+* dominus - male master (of slaves)
+* dux - male general
+* eques - male knight
 * exul - banned person
 * filius - son
 * filia - daughter
 * frater - brother
 * heros - heros
-* legatus - ambassador
+* legatus - male ambassador
 * mater - mother
-* mercator - merchant (including sellers)
-* nauta - sailor
+* mercator - male merchant (including venditor - seller)
+* nauta - male sailor
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * paedagogus - male pedagogue (often a slave)
 * pater - father
 * peregrinus - male stranger
-* plebs - people
 * poeta - poet/playwright
-* praeco - herald
+* praeco - male herald
 * regina - queen
 * rex - king
-* rusticus - farmer
+* rusticus - male farmer
 * sacerdos - male/female priest
 * satyrus - satyr
 * semichorus - semi-chorus
 * senex - old man
 * servus - male slave
 * soror - sister
-* sycophanta - denouncer
-* testis - witness
-* vates - seer
+* sycophanta - male denouncer
+* testis - male/female witness
+* vates - male/female seer
+* venditrix - female vendor
+* vinitor - male vine dresser
 * virgo - young girl/woman
 * uxor - wife
