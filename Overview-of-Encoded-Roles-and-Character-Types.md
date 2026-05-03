@@ -38,7 +38,7 @@
 * pater - father
 * peregrinus - male stranger
 * poeta - poet/playwright
-* praeco - male herald
+* praeco - male/female herald
 * regina - queen
 * rex - king
 * rusticus - male farmer
