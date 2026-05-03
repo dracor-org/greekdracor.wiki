@@ -31,6 +31,7 @@
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
 * paedagogus - male pedagogue (often a slave)
+* parricida - patricide
 * pater - father
 * peregrinus - male stranger
 * poeta - poet/playwright
