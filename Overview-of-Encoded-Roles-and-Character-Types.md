@@ -2,7 +2,6 @@
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
-* astrologus - male astrologer
 * atheniensis - male Athenian
 * avis - bird
 * canis - dog
@@ -26,6 +25,7 @@
 * heros - heros
 * legatus - male ambassador
 * mater - mother
+* mathematicus - male mathematician
 * mercator - male merchant (including venditor - seller)
 * nauta - male sailor
 * nuntius - male messenger
