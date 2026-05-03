@@ -1,4 +1,5 @@
 * accusator - male accuser
+* adulescens - young man
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave
