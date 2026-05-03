@@ -42,7 +42,7 @@
 * soror - sister
 * sycophanta - male denouncer
 * testis - male/female witness
-* vates - male/female seer
+* vates - male/female seer or diviner
 * venditrix - female vendor
 * vinitor - male vine dresser
 * virgo - young girl/woman
