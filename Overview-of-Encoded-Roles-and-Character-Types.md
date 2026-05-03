@@ -30,6 +30,7 @@
 * mater - mother
 * mathematicus - male mathematician
 * mercator - male merchant (including venditor - seller)
+* mortuus - dead man
 * nauta - male sailor
 * nuntius - male messenger
 * nutrix - female nurse (often a slave)
