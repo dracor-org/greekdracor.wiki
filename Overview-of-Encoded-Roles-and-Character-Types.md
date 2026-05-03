@@ -24,6 +24,7 @@
 * filia - daughter
 * frater - brother
 * heros - heros
+* iudex - judge
 * legatus - male ambassador
 * magistratus - male magistrate
 * maritus - husband
