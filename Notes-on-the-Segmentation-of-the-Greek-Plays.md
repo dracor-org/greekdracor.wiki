@@ -49,9 +49,9 @@ _in alphabetical order_
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
+  * `<div type="textpart" subtype="parabasis">` _(lowercase!)_
   * `<div type="textpart" subtype="proagon">`
   * `<div type="textpart" subtype="sphragis">`
-  * `<div type="textpart" subtype="parabasis">` _(lowercase!)_
 
 _The following subtypes need to be checked._  
 _in alphabetical order_  
