@@ -77,4 +77,4 @@ _in alphabetical order_
   * `<div type="textpart" subtype="trochees">`
 
 ## Remarks
-Note that we use those subtypes for segmentation that are generally suitable for all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files, please note that you may use that information to adapt the network data based on your research question.
+Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files, please note that you may use that information to adapt the network data based on your research question.
