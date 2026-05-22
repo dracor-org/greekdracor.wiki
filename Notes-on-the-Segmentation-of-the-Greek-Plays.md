@@ -2,11 +2,11 @@
 The files taken from the Perseus Digital Library encode text parts with `<div type="textpart">` tags, adding different `@subtype` attributes. For the creation of co-occurrence networks, not all `<div type="textpart">` elements are relevant. Therefore, the following overview determines `@subtype` attributes in `<div type="textpart">` elements relevant to the creation of the network data.
 
 ## Elements Relevant to Co-occurrence Networks
-* Tragedies
+* Tragedies  
   * `<div type="textpart" subtype="episode">`
   * `<div type="textpart" subtype="choral">`
-* Comedies
-_in alphabetical order_
+* Comedies  
+_in alphabetical order_  
   * `<div type="textpart" subtype="Agon">`
   * `<div type="textpart" subtype="Choral">`
   * `<div type="textpart" subtype="Episode">`
@@ -53,8 +53,8 @@ _in alphabetical order_
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 
-_The following subtypes need to be checked._
-_in alphabetical order_
+_The following subtypes need to be checked._  
+_in alphabetical order_  
   * `<div type="textpart" subtype="anapests">`
   * `<div type="textpart" subtype="dactyls">`
   * `<div type="textpart" subtype="elegiacs">`
