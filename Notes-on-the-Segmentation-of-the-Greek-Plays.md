@@ -19,42 +19,42 @@ _in alphabetical order_
 
 ## Elements Irrelevant to Co-occurrence Networks
 ### Tragedies
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
-* _(‘group’)_
-  * `<div type="textpart" subtype="epode">`
-  * `<div type="textpart" subtype="mesode">`
-* _(single)_ 
-  * `<div type="textpart" subtype="anapests">`
-  * `<div type="textpart" subtype="close">`
+* _(single)_
   * `<div type="textpart" subtype="ephymn">`
   * `<div type="textpart" subtype="ephymn.">` _(Aeschylus, Agamemnon)_
   * `<div type="textpart" subtype="ephymnion">` _(Aeschylus, Suppliant Woman)_
+  * `<div type="textpart" subtype="epode">`
+  * `<div type="textpart" subtype="mesode">`
+* _(single, to be checked)_ 
+  * `<div type="textpart" subtype="anapests">`
+  * `<div type="textpart" subtype="close">`
   * `<div type="textpart" subtype="lyric">`
   * `<div type="textpart" subtype="trochees">`
 
 ### Comedies
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="epirrheme">`
   * `<div type="textpart" subtype="Epirrheme">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antepirrheme">`
-* _(group)_  
+* _(pair)_  
   * `<div type="textpart" subtype="katakeleusmenos">`
   * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antikatakeleusmenos">` 
   * `<div type="textpart" subtype="antikatakeleusmenos">` _(Knights)_
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="pnigos">`
   * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
   * `<div type="textpart" subtype="antipnigos">`
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="prelude">`
   * `<div type="textpart" subtype="antiprelude">`
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="proepirrheme">`
   * `<div type="textpart" subtype="antiproepirrheme">`
-* _(group)_ 
+* _(pair)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
