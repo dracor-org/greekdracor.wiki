@@ -3,8 +3,9 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
 
 ## Elements Relevant to Co-occurrence Networks
 ### Tragedies  
-  * `<div type="textpart" subtype="episode">`
+_in alphabetical order_  
   * `<div type="textpart" subtype="choral">`
+  * `<div type="textpart" subtype="episode">`
 ### Comedies  
 _in alphabetical order_  
   * `<div type="textpart" subtype="Agon">`
