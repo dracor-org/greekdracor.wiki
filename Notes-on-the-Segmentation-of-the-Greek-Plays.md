@@ -3,65 +3,64 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
 
 ## Elements Relevant to Co-occurrence Networks
 * Tragedies
-  * <div type="textpart" subtype="episode">
-  * <div type="textpart" subtype="choral">
+  * `<div type="textpart" subtype="episode">`
+  * `<div type="textpart" subtype="choral">`
 * Comedies
 _in alphabetical order_
-  * <div type="textpart" subtype="Agon">
-  * <div type="textpart" subtype="Choral">
-  * <div type="textpart" subtype="Episode">
-  * <div type="textpart" subtype="Exodus">
-  * <div type="textpart" subtype="Lyric-Scene">
-  * <div type="textpart" subtype="Parabasis"> _(uppercase!)_
-  * <div type="textpart" subtype="Parodos">
-  * <div type="textpart" subtype="Prologue"> _(uppercase!)_
+  * `<div type="textpart" subtype="Agon">`
+  * `<div type="textpart" subtype="Choral">`
+  * `<div type="textpart" subtype="Episode">`
+  * `<div type="textpart" subtype="Exodus">`
+  * `<div type="textpart" subtype="Lyric-Scene">`
+  * `<div type="textpart" subtype="Parabasis">` _(uppercase!)_
+  * `<div type="textpart" subtype="Parodos">`
+  * `<div type="textpart" subtype="Prologue">` _(uppercase!)_
 
 ## Elements Irrelevant to Co-occurrence Networks
 * Tragedies
-  * <div type="textpart" subtype="strophe">
-  * <div type="textpart" subtype="antistrophe">
+  * `<div type="textpart" subtype="strophe">`
+  * `<div type="textpart" subtype="antistrophe">`
 
-  * <div type="textpart" subtype="mesode">
-  * <div type="textpart" subtype="epode">
-  * <div type="textpart" subtype="anapests">
+  * `<div type="textpart" subtype="mesode">`
+  * `<div type="textpart" subtype="epode">`
+  * `<div type="textpart" subtype="anapests">`
 * Comedies
-  * <div type="textpart" subtype="epirrheme">
-  * <div type="textpart" subtype="Epirrheme"> _(Frogs, Knights)_
-  * <div type="textpart" subtype="antepirrheme">
+  * `<div type="textpart" subtype="epirrheme">`
+  * `<div type="textpart" subtype="Epirrheme">` _(Frogs, Knights)_
+  * `<div type="textpart" subtype="antepirrheme">`
 
-  * <div type="textpart" subtype="katakeleusmenos">
-  * <div type="textpart" subtype="Katakeleusmenos"> _(Frogs, Knights)_
-  * <div type="textpart" subtype="antikatakeleusmenos"> 
-  * <div type="textpart" subtype="antikatakeleusmenos"> _(Knights)_
+  * `<div type="textpart" subtype="katakeleusmenos">`
+  * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
+  * `<div type="textpart" subtype="antikatakeleusmenos">` 
+  * `<div type="textpart" subtype="antikatakeleusmenos">` _(Knights)_
 
-  * <div type="textpart" subtype="parabasis"> _(lowercase!)_
+  * `<div type="textpart" subtype="parabasis">` _(lowercase!)_
 
-  * <div type="textpart" subtype="pnigos">
-  * <div type="textpart" subtype="Pnigos"> _(Frogs)_
-  * <div type="textpart" subtype="antipnigos">
+  * `<div type="textpart" subtype="pnigos">`
+  * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
+  * `<div type="textpart" subtype="antipnigos">`
 
-  * <div type="textpart" subtype="proagon">
+  * `<div type="textpart" subtype="proagon">`
 
-  * <div type="textpart" subtype="prelude">
-  * <div type="textpart" subtype="antiprelude">
+  * `<div type="textpart" subtype="prelude">`
+  * `<div type="textpart" subtype="antiprelude">`
 
-  * <div type="textpart" subtype="proepirrheme">
-  * <div type="textpart" subtype="antiproepirrheme">
+  * `<div type="textpart" subtype="proepirrheme">`
+  * `<div type="textpart" subtype="antiproepirrheme">`
 
-  * <div type="textpart" subtype="sphragis">
+  * `<div type="textpart" subtype="sphragis">`
 
-  * <div type="textpart" subtype="strophe">
-  * <div type="textpart" subtype="antistrophe">
+  * `<div type="textpart" subtype="strophe">`
+  * `<div type="textpart" subtype="antistrophe">`
 
 _The following subtypes need to be checked._
 _in alphabetical order_
-  * <div type="textpart" subtype="anapests">
-  * <div type="textpart" subtype="dactyls">
-  * <div type="textpart" subtype="elegiacs">
-  * <div type="textpart" subtype="iambics">
-  * <div type="textpart" subtype="lyric">
-  * <div type="textpart" subtype="monody">
-  * <div type="textpart" subtype="prologue"> _(lowercase!)_
-  * <div type="textpart" subtype="tetrameters">
-  * <div type="textpart" subtype="trochees">
-
+  * `<div type="textpart" subtype="anapests">`
+  * `<div type="textpart" subtype="dactyls">`
+  * `<div type="textpart" subtype="elegiacs">`
+  * `<div type="textpart" subtype="iambics">`
+  * `<div type="textpart" subtype="lyric">`
+  * `<div type="textpart" subtype="monody">`
+  * `<div type="textpart" subtype="prologue">` _(lowercase!)_
+  * `<div type="textpart" subtype="tetrameters">`
+  * `<div type="textpart" subtype="trochees">`
