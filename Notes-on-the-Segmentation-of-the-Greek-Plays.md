@@ -19,7 +19,7 @@ _in alphabetical order_
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
-* _(pair)_ 
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
@@ -39,26 +39,26 @@ _in alphabetical order_
   * `<div type="textpart" subtype="trochaic">`
 
 ### Comedies
-* _(pair)_ 
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="epirrheme">`
   * `<div type="textpart" subtype="Epirrheme">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antepirrheme">`
-* _(pair)_  
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="katakeleusmenos">`
   * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antikatakeleusmenos">` 
   * `<div type="textpart" subtype="antikatakeleusmenos">` _(Knights)_
-* _(pair)_ 
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="pnigos">`
   * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
   * `<div type="textpart" subtype="antipnigos">`
-* _(pair)_ 
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="prelude">`
   * `<div type="textpart" subtype="antiprelude">`
-* _(pair)_ 
+* _(related subtypes)_  
   * `<div type="textpart" subtype="proepirrheme">`
   * `<div type="textpart" subtype="antiproepirrheme">`
-* _(pair)_ 
+* _(related subtypes)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
