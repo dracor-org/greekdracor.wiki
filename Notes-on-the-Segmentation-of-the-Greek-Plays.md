@@ -18,40 +18,40 @@ _in alphabetical order_
 
 ## Elements Irrelevant to Co-occurrence Networks
 * Tragedies
+* _(group)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
-
+* _(single)_ 
   * `<div type="textpart" subtype="mesode">`
   * `<div type="textpart" subtype="epode">`
   * `<div type="textpart" subtype="anapests">`
 * Comedies
+* _(group)_ 
   * `<div type="textpart" subtype="epirrheme">`
   * `<div type="textpart" subtype="Epirrheme">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antepirrheme">`
-
+* _(group)_  
   * `<div type="textpart" subtype="katakeleusmenos">`
   * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antikatakeleusmenos">` 
   * `<div type="textpart" subtype="antikatakeleusmenos">` _(Knights)_
-
-  * `<div type="textpart" subtype="parabasis">` _(lowercase!)_
-
+* _(group)_ 
   * `<div type="textpart" subtype="pnigos">`
   * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
   * `<div type="textpart" subtype="antipnigos">`
-
-  * `<div type="textpart" subtype="proagon">`
-
+* _(group)_ 
   * `<div type="textpart" subtype="prelude">`
   * `<div type="textpart" subtype="antiprelude">`
-
+* _(group)_ 
   * `<div type="textpart" subtype="proepirrheme">`
   * `<div type="textpart" subtype="antiproepirrheme">`
-
-  * `<div type="textpart" subtype="sphragis">`
-
+* _(group)_ 
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
+* _(single)_
+  * `<div type="textpart" subtype="proagon">`
+  * `<div type="textpart" subtype="sphragis">`
+  * `<div type="textpart" subtype="parabasis">` _(lowercase!)_
 
 _The following subtypes need to be checked._  
 _in alphabetical order_  
