@@ -12,3 +12,5 @@ In some plays, the chorus is temporarily split up into semi-choruses. We encode 
             <name>Ἡμιχόριον 2</name>
           </personGrp>
 ```
+## Sophocles’ “Ichneutai”
+Note that there is no scene segmentation for Sophocles’ “Ichneutai” due to its fragmentaric state.
