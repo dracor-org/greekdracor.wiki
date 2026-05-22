@@ -17,7 +17,7 @@ _in alphabetical order_
   * `<div type="textpart" subtype="Parodos">`
   * `<div type="textpart" subtype="Prologue">` _(uppercase!)_
 
-## Elements Irrelevant to Co-occurrence Networks
+## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
 * _(pair)_ 
   * `<div type="textpart" subtype="strophe">`
@@ -31,7 +31,9 @@ _in alphabetical order_
 * _(single, to be checked)_ 
   * `<div type="textpart" subtype="anapests">`
   * `<div type="textpart" subtype="close">`
+  * `<div type="textpart" subtype="dialogue">`
   * `<div type="textpart" subtype="hexameter">`
+  * `<div type="textpart" subtype="kommos">`
   * `<div type="textpart" subtype="lyric">`
   * `<div type="textpart" subtype="trochees">`
   * `<div type="textpart" subtype="trochaic">`
@@ -77,4 +79,4 @@ _in alphabetical order_
   * `<div type="textpart" subtype="trochees">`
 
 ## Remarks
-Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files, please note that you may use that information to adapt the network data based on your research question.
+Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files via the subtypes or via `@n` or `@met` attributes, please note that you may use that information to adapt the network data based on your research question.
