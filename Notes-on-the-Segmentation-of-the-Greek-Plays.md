@@ -24,8 +24,8 @@ _in alphabetical order_
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
   * `<div type="textpart" subtype="ephymn">`
-  * `<div type="textpart" subtype="ephymn.">` _(Aeschylus,_ Agamemnon_)_
-  * `<div type="textpart" subtype="ephymnion">` _(Aeschylus,_ Suppliant Woman_)_
+  * `<div type="textpart" subtype="ephymn.">` _(Aeschylus,_ Agamemnon _)_
+  * `<div type="textpart" subtype="ephymnion">` _(Aeschylus,_ Suppliant Woman _)_
   * `<div type="textpart" subtype="epode">`
   * `<div type="textpart" subtype="mesode">`
 * _(single, to be checked)_ 
