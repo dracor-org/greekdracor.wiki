@@ -20,10 +20,10 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
 #### Elements in Typical Order  
   * Prologue (iambic trimeters, sometimes including a song)
   * Parodos (usually strophic songs, recitative iambic, trochaic, or anapaestic tetrameters, often ending with a pnigos that consists of dimeter verses)
-  * Agon (often a epirrhematic syzygy that consists of a song, a speech or epirrhema in _iambic, trochaic, or anapaestic_ tetrameters, a song, a speech or antepirrhema in _iambic, trochaic, or anapaestic_ tetrameters; in some plays iambic trimeters are found insted of an epirrhematic syzygy)
+  * Agon (often a epirrhematic syzygy that consists of a song, a speech or epirrhema in iambic, trochaic, or anapaestic tetrameters, a song, a speech or antepirrhema in iambic, trochaic, or anapaestic tetrameters; in some plays iambic trimeters are found insted of an epirrhematic syzygy)
   * Parabasis (a speech in – usually anapaestic – tetrameters, an epirrhematic syzygy)
-  * Episode
-  * Exodos
+  * Episode (usually iambic trimeters)
+  * Exodos (iambic, trochaic, or anapaestic tatrameters)
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
