@@ -45,14 +45,18 @@ _in alphabetical order_
   * `<div type="textpart" subtype="antepirrheme">`
 * _(related subtypes)_ 
   * `<div type="textpart" subtype="katakeleusmenos">`
-  * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
+  * `<div type="textpart" subtype="Katakeleusmenos">`
+  * `<div type="textpart" subtype="katakeleusmos">` _(Knights)_
+  * `<div type="textpart" subtype="Katakeleusmos">` _(Knights, Frogs)_
+
   * `<div type="textpart" subtype="antikatakeleusmenos">` 
   * `<div type="textpart" subtype="antikatakeleusmos">` _(Knights)_
-  * `<div type="textpart" subtype="Antikatakeleusmos">` _(Knights)_
+  * `<div type="textpart" subtype="Antikatakeleusmos">` _(Knights, Frogs)_
 * _(related subtypes)_ 
   * `<div type="textpart" subtype="pnigos">`
   * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
   * `<div type="textpart" subtype="antipnigos">`
+  * `<div type="textpart" subtype="Antipnigos">` _(Frogs)_
 * _(related subtypes)_ 
   * `<div type="textpart" subtype="prelude">`
   * `<div type="textpart" subtype="antiprelude">`
