@@ -22,8 +22,9 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
   * Parodos (usually strophic songs, recitative iambic, trochaic, or anapaestic tetrameters, often ending with a pnigos that consists of dimeter verses)
   * Agon (often a epirrhematic syzygy that consists of a song, a speech or epirrhema in iambic, trochaic, or anapaestic tetrameters, a song, a speech or antepirrhema in iambic, trochaic, or anapaestic tetrameters; in some plays iambic trimeters are found insted of an epirrhematic syzygy)
   * Parabasis (a speech in – usually anapaestic – tetrameters, an epirrhematic syzygy)
-  * Episode (usually iambic trimeters)
+  * Episodes (usually iambic trimeters) / lyric scenes
   * Exodos (iambic, trochaic, or anapaestic tatrameters)
+Note that there might also be more than one parabasis or similar.
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
@@ -93,6 +94,28 @@ _in alphabetical order_
 
 ## Remarks
 Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files via the `@subtype` attributes or via `@n` or `@met` attributes, please note that you may use that information to adapt the network data based on your research question.
+
+## Appendix
+### Structure of Aristophanes’ Comedies
+Gelzer (1979) suggests the following overall structure for Aristophanes’ Comedies. Note that the overview only gives the structure at the first level.
+### Acharnians
+1. Prologue (1–203)
+1. Parodos (204–241)
+1. Episode (242–279)
+1. Agon (280–346)
+1. Episode (347–488)
+1. Episode (489–625)
+1. Parabase (626–718)
+1. Episode (719–835)
+1. Choral (836–859)
+1. Episode (860–928)
+1. Lyric scene (929–951)
+1. Episode (952–970)
+1. Choral (971–999)
+1. Episode (1000–1142)
+1. Choral (1143–1173)
+1. Episode (1174–1226)
+1. Exodos (1227–1234) 
 
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
