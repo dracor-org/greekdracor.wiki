@@ -3,11 +3,11 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
 
 ## Elements Relevant to Co-occurrence Networks
 ### Tragedies  
-_in alphabetical order_  
+#### Elements in Alphabetical Order  
   * `<div type="textpart" subtype="choral">`
   * `<div type="textpart" subtype="episode">`
-### Comedies  
-_in alphabetical order_  
+### Old  Comedies
+#### Elements in Alphabetical Order  
   * `<div type="textpart" subtype="Agon">`
   * `<div type="textpart" subtype="Choral">`
   * `<div type="textpart" subtype="Episode">`
@@ -15,7 +15,15 @@ _in alphabetical order_
   * `<div type="textpart" subtype="Lyric-Scene">`
   * `<div type="textpart" subtype="Parabasis">` _(uppercase!)_
   * `<div type="textpart" subtype="Parodos">`
-  * `<div type="textpart" subtype="Prologue">` _(uppercase!)_
+  * `<div type="textpart" subtype="Prologue">` _(uppercase!)_  
+
+#### Elements in Typical Order  
+  * Prologue (iambic trimeters, sometimes including a song)
+  * Parodos (usually strophic songs, recitative iambic, trochaic, or anapaestic tetrameters, often ending with a pnigos that consists of dimeter verses)
+  * Agon (often a epirrhematic syzygy that consists of a song, a speech or epirrhema in _iambic, trochaic, or anapaestic_ tetrameters, a song, a speech or antepirrhema in _iambic, trochaic, or anapaestic_ tetrameters; in some plays iambic trimeters are found insted of an epirrhematic syzygy)
+  * Parabasis (a speech in – usually anapaestic – tetrameters, an epirrhematic syzygy)
+  * Episode
+  * Exodos
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
