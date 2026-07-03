@@ -95,6 +95,6 @@ _in alphabetical order_
 Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files via the `@subtype` attributes or via `@n` or `@met` attributes, please note that you may use that information to adapt the network data based on your research question.
 
 ## Literature
-Gelzer, Thomas: Feste Strukturen in der Komödie des Aristophanes. In: Aristophane. Edited by J. M. Bremer and E. W. Handley. Geneva: Fondation Hardt 1991 (Entretiens sur l’Antiquité Classique 38), pp. 51–96.  
+Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
 Henderson, Jeffrey: Introduction. In: Aristophanes: Acharnians. Knights. Edited and translated by Jeffrey Henderson. Cambridge, MA; London: Harvard University Press 1998 (Loeb Classical Library 178), pp. 1–39.  
 Parker, L. P. E.: The Songs of Aristophanes. Oxford: Clarendon Press 1997.
