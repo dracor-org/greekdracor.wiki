@@ -47,7 +47,8 @@ _in alphabetical order_
   * `<div type="textpart" subtype="katakeleusmenos">`
   * `<div type="textpart" subtype="Katakeleusmenos">` _(Frogs, Knights)_
   * `<div type="textpart" subtype="antikatakeleusmenos">` 
-  * `<div type="textpart" subtype="antikatakeleusmenos">` _(Knights)_
+  * `<div type="textpart" subtype="antikatakeleusmos">` _(Knights)_
+  * `<div type="textpart" subtype="Antikatakeleusmos">` _(Knights)_
 * _(related subtypes)_ 
   * `<div type="textpart" subtype="pnigos">`
   * `<div type="textpart" subtype="Pnigos">` _(Frogs)_
