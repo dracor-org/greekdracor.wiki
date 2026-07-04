@@ -182,6 +182,26 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (1191–1304)
 1. Exodos (1305–1359)
 
+#### Aves
+1. Prologos (1–208)
+1. Parodos (209–326)
+1. Epirrhematic agon (327–399)
+1. Lyric dialogue (400–433)
+1. Episode (434–450)
+1. Epirrhematic agon (451–626)
+1. Lyric scene (627–638)
+1. Mixed passage (639–675)
+1. Parabasis (676–800)
+1. Episodes with separating stanzas (801–1057)
+1. Syzygy, parabasis (1058–1117)
+1. Episodes with separating stanzas (1118–1312)
+1. Lyric dialogue (1313–1334)
+1. Episode (1335–1469)
+1. Episodes with separating stanzas (1470–1705)
+1. Episode (1706–1719)
+1. Exodos (1720–1765)
+
+
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
 Henderson, Jeffrey: Introduction. In: Aristophanes: Acharnians. Knights. Edited and translated by Jeffrey Henderson. Cambridge, MA; London: Harvard University Press 1998 (Loeb Classical Library 178), pp. 1–39.  
