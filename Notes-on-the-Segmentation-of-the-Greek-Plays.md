@@ -129,15 +129,28 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (942–972)
 1. Choral (973–996)
 1. Episode (997–1110)
-1. Choral, kommos (1111–1150)
+1. Kommos (1111–1150)
 1. Episode (1151–1263)
 1. Syzygy, parabasis (1264–1315)
 1. Tetrametric episode (1316–1334)
 1. Episode (1335–1408)
 
-####
-
-
+#### Nubes
+1. Prologue (1–262)
+1. Parodos (263–355)
+1. Tetrametric episode including a lyric dialogue (356–477)
+1. Episode (478–509)
+1. Parabasis (510–626)
+1. Episodes with separating stanzas (627–888)
+1. Epirrhematic agon (889–1104)
+1. Episode (1105–1112)
+1. Tetrametric recitative, parabasis (1113–1130)
+1. Episodes with separating stanzas (1131–1302)
+1. Choral (1303–1320)
+1. Episode (1321–1344)
+1. Epirrhematic agon (1345–1451)
+1. Episode (1452–1509)
+1. Exodos (1510)
 
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
