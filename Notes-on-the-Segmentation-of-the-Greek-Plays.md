@@ -218,6 +218,20 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (1160–1226)
 1. Exodos (1227–1231)
 
+#### Lysistrata
+1. Prologue (1–253)
+1. Parodos (254–386)
+1. Episode (387–466)
+1. Epirrhematic agon (467–607)
+1. Episode (608–613)
+1. Tetrametric scene, parabasis (614–705)
+1. Episode (706–780)
+1. Lyric scene (781–828)
+1. Episode with separating lyric dialogue (829–1013)
+1. Tetrametric scene (1014–1042)
+1. Mixed passage (1043–1215: 1043–1071, 1072–1188, 1189–1215)
+1. Episode with dance songs and tetrameters (1216–1320)
+
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
 Henderson, Jeffrey: Introduction. In: Aristophanes: Acharnians. Knights. Edited and translated by Jeffrey Henderson. Cambridge, MA; London: Harvard University Press 1998 (Loeb Classical Library 178), pp. 1–39.  
