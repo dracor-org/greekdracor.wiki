@@ -201,6 +201,22 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (1706–1719)
 1. Exodos (1720–1765)
 
+#### Thesmophoriazusae
+1. Prologue (1–294)
+1. Ritual scene (295–371)
+1. Mixed passage (372–573: 372–433, 434–458, 459–519, 520–573)
+1. Episode (574–654)
+1. Tetrametric scene including a song (655–688)
+1. Episode (689–698)
+1. Tetrametric scene including songs (699–727)
+1. Episode (728–784)
+1. Parabasis (785–845)
+1. Episode (846–946)
+1. Lyric scene (947–1000)
+1. Episode including monodies (1001–1135)
+1. Choral (1136–1159)
+1. Episode (1160–1226)
+1. Exodos (1227–1231)
 
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
