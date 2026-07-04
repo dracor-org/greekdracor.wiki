@@ -23,7 +23,7 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
   * Agon (often a epirrhematic syzygy that consists of a song, a speech or epirrhema in iambic, trochaic, or anapaestic tetrameters, a song, a speech or antepirrhema in iambic, trochaic, or anapaestic tetrameters; in some plays iambic trimeters are found insted of an epirrhematic syzygy)
   * Parabasis (a speech in – usually anapaestic – tetrameters, an epirrhematic syzygy)
   * Episodes (usually iambic trimeters) / lyric scenes
-  * Exodos (iambic, trochaic, or anapaestic tatrameters)
+  * Exodos (iambic, trochaic, or anapaestic tatrameters)  
 Note that there might also be more than one parabasis or similar.
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
