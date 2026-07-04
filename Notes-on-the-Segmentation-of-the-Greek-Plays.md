@@ -24,6 +24,7 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
   * Parabasis (a speech in – usually anapaestic – tetrameters, an epirrhematic syzygy)
   * Episodes (usually iambic trimeters) / lyric scenes
   * Exodos (iambic, trochaic, or anapaestic tatrameters)  
+
 Note that there might also be more than one parabasis or similar.
 
 ## Elements Rather Irrelevant to Co-occurrence Networks
