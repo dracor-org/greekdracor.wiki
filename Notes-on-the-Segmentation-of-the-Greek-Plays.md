@@ -152,6 +152,25 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (1452–1509)
 1. Exodos (1510)
 
+#### Vespae
+1. Prologue (1–229)
+1. Parodos (230–333)
+1. Epirrhematic agon (334–402)
+1. Syzygy (403–525)
+1. Epirrhematic Agon (526–728)
+1. Lyric dialogue (729–759)
+1. Episode (760–862)
+1. Lyric scene (863–890)
+1. Episode (891–1008)
+1. Parabasis (1009–1121)
+1. Episode (1122–1264)
+1. Choral and recitative, parabasis(?) (1265–1291)
+1. Episode (1292–1449)
+1. Choral (1450–1473)
+1. Episode including a lyric dialogue (1474–1515)
+1. Exodos (1516–1537)
+
+
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
 Henderson, Jeffrey: Introduction. In: Aristophanes: Acharnians. Knights. Edited and translated by Jeffrey Henderson. Cambridge, MA; London: Harvard University Press 1998 (Loeb Classical Library 178), pp. 1–39.  
