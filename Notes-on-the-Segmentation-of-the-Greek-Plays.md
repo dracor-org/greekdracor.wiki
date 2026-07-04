@@ -98,7 +98,7 @@ Note that we use those subtypes that are generally suitable for the segmentation
 
 ## Appendix
 ### Structure of Aristophanes’ Comedies
-The following overview is based on Gelzer (1979). It gives the overall structure for Aristophanes’ comedies. Note that the overview only gives the structure at the first level.
+The following overview is based on Gelzer (1979). It gives the overall structure for Aristophanes’ comedies and the related PDL encoding. Note that the overview only gives the structure at the first level.
 
 #### Acharnenses
 1. Prologue (1–203) – PDL: `<div type="textpart" subtype="Prologue">`
