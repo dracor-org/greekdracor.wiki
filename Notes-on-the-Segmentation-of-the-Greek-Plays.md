@@ -97,14 +97,15 @@ Note that we use those subtypes that are generally suitable for the segmentation
 
 ## Appendix
 ### Structure of Aristophanes’ Comedies
-Gelzer (1979) suggests the following overall structure for Aristophanes’ Comedies. Note that the overview only gives the structure at the first level.
-### Acharnians
+The following overview is based on Gelzer (1979). It gives the overall structure for Aristophanes’ comedies. Note that the overview only gives the structure at the first level.
+
+#### Acharnenses
 1. Prologue (1–203) – PDL: `<div type="textpart" subtype="Prologue">`
 1. Parodos (204–241) – PDL: `<div type="textpart" subtype="Parodos">`
-1. Episode (242–279) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
+1. Episode including a choral (242–279) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
 1. Agon (280–346) – PDL: `<div type="textpart" subtype="Parodos">`
-1. Episode (347–488) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
-1. Episode (489–625) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
+1. Episodes with separating stanzas (347–488) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
+1. Episodes with separating stanzas (489–625) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
 1. Parabasis (626–718) – PDL: `<div type="textpart" subtype="Parabasis">`
 1. Episode (719–835) – PDL: `<div type="textpart" subtype="Episode">`
 1. Choral (836–859) – PDL: `<div type="textpart" subtype="Choral">`
@@ -112,10 +113,31 @@ Gelzer (1979) suggests the following overall structure for Aristophanes’ Comed
 1. Lyric scene (929–951) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
 1. Episode (952–970) – PDL: `<div type="textpart" subtype="Episode">`
 1. Choral (971–999) – PDL: `<div type="textpart" subtype="Choral">`
-1. Episode (1000–1142) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
+1. Episodes with separating stanzas (1000–1142) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
 1. Choral (1143–1173) – PDL: `?`
 1. Episode (1174–1226) – PDL: `<div type="textpart" subtype="Episode">`
 1. Exodos (1227–1234) – PDL: `<div type="textpart" subtype="Exodus">` 
+
+#### Equites
+1. Prologue (1–241)
+1. Parodos (242–283)
+1. Epirrhematic agon (284–460)
+1. Episode (461–497)
+1. Parabasis (498–610)
+1. Episodes with separating stanzas (611–755)
+1. Epirrhematic agon (756–941)
+1. Episode (942–972)
+1. Choral (973–996)
+1. Episode (997–1110)
+1. Choral, kommos (1111–1150)
+1. Episode (1151–1263)
+1. Syzygy, parabasis (1264–1315)
+1. Tetrametric episode (1316–1334)
+1. Episode (1335–1408)
+
+####
+
+
 
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
