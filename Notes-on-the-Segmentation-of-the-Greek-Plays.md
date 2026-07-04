@@ -170,6 +170,17 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode including a lyric dialogue (1474–1515)
 1. Exodos (1516–1537)
 
+#### Pax
+1. Prologue (1–300)
+1. Parodos (301–345)
+1. Mixed passage (346–656: 346–425, 426–507, 508–581, 582–656)
+1. Episode (657–728)
+1. Parabasis (729–818)
+1. Episodes with separating stanzas (819–921)
+1. Episodes with separating stanzas (922–1126)
+1. Syzygy, parabasis (1127–1190)
+1. Episode (1191–1304)
+1. Exodos (1305–1359)
 
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
