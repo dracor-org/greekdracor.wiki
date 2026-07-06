@@ -187,7 +187,7 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (434–450) – PDL: `<div type="textpart" subtype="Episode">`
 1. Epirrhematic agon (451–626) – PDL: `<div type="textpart" subtype="Agon">`
 1. Lyric scene (627–638) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
-1. Mixed passage (639–675) – PDL: `<div type="textpart" subtype="Episode">`
+1. Mixed passage (639–675: 639–657, 658–660, 661–675) – PDL: `<div type="textpart" subtype="Episode">`
 1. Parabasis (676–800) – PDL: `<div type="textpart" subtype="Parabasis">`
 1. Episodes with separating strophes (“Sprechszenen mit trennenden Strophen”) (801–1057) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
 1. Syzygy, parabasis (1058–1117) – PDL: `<div type="textpart" subtype="Parabasis">`
