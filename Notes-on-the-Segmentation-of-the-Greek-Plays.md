@@ -36,18 +36,18 @@ Note that there might also be more than one parabasis or similar.
   * `<div type="textpart" subtype="strophe">`
   * `<div type="textpart" subtype="antistrophe">`
 * _(single)_
+  * `<div type="textpart" subtype="anapests">`
+  * `<div type="textpart" subtype="close">`
+  * `<div type="textpart" subtype="dialogue">`
   * `<div type="textpart" subtype="ephymn">`
   * `<div type="textpart" subtype="ephymn.">` _(Aeschylus,_ Agamemnon _)_
   * `<div type="textpart" subtype="ephymnion">` _(Aeschylus,_ Suppliant Woman _)_
   * `<div type="textpart" subtype="epode">`
-  * `<div type="textpart" subtype="mesode">`
-* _(single, to be checked)_ 
-  * `<div type="textpart" subtype="anapests">`
-  * `<div type="textpart" subtype="close">`
-  * `<div type="textpart" subtype="dialogue">`
   * `<div type="textpart" subtype="hexameter">`
+  * `<div type="textpart" subtype="iambics">`
   * `<div type="textpart" subtype="kommos">`
   * `<div type="textpart" subtype="lyric">`
+  * `<div type="textpart" subtype="mesode">`
   * `<div type="textpart" subtype="trochees">`
   * `<div type="textpart" subtype="trochaic">`
 
