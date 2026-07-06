@@ -27,6 +27,9 @@ The files taken from the Perseus Digital Library encode text parts with `<div ty
 
 Note that there might also be more than one parabasis or similar.
 
+### New Comedies
+* `<div n="1" type="act">` (The value of `@n` changes.)
+
 ## Elements Rather Irrelevant to Co-occurrence Networks
 ### Tragedies
 * _(related subtypes)_ 
@@ -48,7 +51,7 @@ Note that there might also be more than one parabasis or similar.
   * `<div type="textpart" subtype="trochees">`
   * `<div type="textpart" subtype="trochaic">`
 
-### Comedies
+### Old Comedies
 * _(related subtypes)_
   * `<div type="textpart" subtype="epirrhema">` _(Acharnenses)_
   * `<div type="textpart" subtype="epirrheme">` _(Aves, Equites, Lysistrata, Nubes, Pax, Thesmophoriazusae, Vespae)_
@@ -88,6 +91,9 @@ Note that there might also be more than one parabasis or similar.
   * `<div type="textpart" subtype="sphragis">`
   * `<div type="textpart" subtype="tetrameters">`
   * `<div type="textpart" subtype="trochees">`
+
+### New Comedies
+* none
 
 ## Remarks
 Note that we use those subtypes that are generally suitable for the segmentation of all the plays in GreekDraCor. In individual plays, some changes in metre may indicate changes in character configurations or co-occurrences. However, as the respective metre does not generally indicate such changes in all plays in the corpus, we do not consider it for the overall segmentation strategy. As the metrical information is available in the files via the `@subtype` attributes or via `@n` or `@met` attributes, please note that you may use that information to adapt the network data based on your research question.
