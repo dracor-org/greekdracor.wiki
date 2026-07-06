@@ -244,18 +244,6 @@ Overall, the PDL files encoded the structure at the highest level as suggested b
 1. Choral (1482–1499) – PDL: `<div type="textpart" subtype="Episode">`
 1. Exodos (1500–1533) – PDL: `<div type="textpart" subtype="Exodus">`
 
-#### Ecclesiazusae
-1. Prologue (1–284) – PDL: `<div type="textpart" subtype="Prologue">`
-1. Tetrametric scene, exodos (“Langversszene (Exodos statt Parodos)”) (285–310) – PDL: `<div type="textpart" subtype="Exodus">`
-1. Episode (311–477) – PDL: `<div type="textpart" subtype="Episode">`
-1. Tetrametric scene, parodos (“Langversszene (Epiparodos)”) (478–503) – PDL: `<div type="textpart" subtype="Parodos">`
-1. Mixed passage (504–729: 504–570, 571–709, 710–729) – PDL: `<div type="textpart" subtype="Choral">` (504–570) + <div type="textpart" subtype="Agon"> (571–729)
-1. Episode (730–876) – PDL: `<div type="textpart" subtype="Episode">`
-1. Episode with lyric passages (“Sprechszene mit lyr. Einlagen”) (877–1111) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
-1. Episode (1112–1153) – PDL: `<div type="textpart" subtype="Episode">`
-1. Choral recitative, parabasis (“Chorrezitation (verkürzte Nebenparabase)”) (1154–1162) – PDL: `<div type="textpart" subtype="Parabasis">`
-1. Exodos (1163–1183) – PDL: `<div type="textpart" subtype="Exodus">`
-
 #### Plutus
 1. Prologue (1–252) – PDL: `<div type="textpart" subtype="Prologue">`
 1. Parodos (253–289) – PDL: `<div type="textpart" subtype="Parodos">`
@@ -270,6 +258,20 @@ Overall, the PDL files encoded the structure at the highest level as suggested b
 1. Episode (1097–1170) – PDL: `<div type="textpart" subtype="Episode">`
 1. Episode (1171–1207) – PDL: `<div type="textpart" subtype="Episode">`
 1. Exodos (1208–1209) – PDL: `<div type="textpart" subtype="Exodus">`
+
+#### Ecclesiazusae
+1. Prologue (1–284) – PDL: `<div type="textpart" subtype="Prologue">`
+1. Tetrametric scene, exodos (“Langversszene (Exodos statt Parodos)”) (285–310) – PDL: `<div type="textpart" subtype="Exodus">`
+1. Episode (311–477) – PDL: `<div type="textpart" subtype="Episode">`
+1. Tetrametric scene, parodos (“Langversszene (Epiparodos)”) (478–503) – PDL: `<div type="textpart" subtype="Parodos">`
+1. Mixed passage (504–729: 504–570, 571–709, 710–729) – PDL: `<div type="textpart" subtype="Choral">` (504–570) + <div type="textpart" subtype="Agon"> (571–729)
+1. Episode (730–876) – PDL: `<div type="textpart" subtype="Episode">`
+1. Episode with lyric passages (“Sprechszene mit lyr. Einlagen”) (877–1111) – PDL: `<div type="textpart" subtype="Lyric-Scene">`
+1. Episode (1112–1153) – PDL: `<div type="textpart" subtype="Episode">`
+1. Choral recitative, parabasis (“Chorrezitation (verkürzte Nebenparabase)”) (1154–1162) – PDL: `<div type="textpart" subtype="Parabasis">`
+1. Exodos (1163–1183) – PDL: `<div type="textpart" subtype="Exodus">`
+
+
 
 
 
