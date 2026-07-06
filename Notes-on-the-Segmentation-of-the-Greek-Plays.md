@@ -94,7 +94,8 @@ Note that we use those subtypes that are generally suitable for the segmentation
 
 ## Appendix
 ### Structure of Aristophanes’ Comedies
-The following overview is based on Gelzer (1979). It gives the overall structure for Aristophanes’ comedies and the related PDL encoding. Note that the overview only gives the structure at the first level.
+The following overview is based on Gelzer (1979). It gives the overall structure for Aristophanes’ comedies and the related PDL encoding. Note that the overview only gives the structure at the first level.  
+Overall, the PDL files encoded the structure at the highest level as suggested by Gelzer (1979), with the verse lines occasionally differing one or two lines, most probably due to a different textual basis. However, note the difference in structure for “Acharnenses” and “Ecclesiazusae”.
 
 #### Acharnenses
 1. Prologue (1–203) – PDL: `<div type="textpart" subtype="Prologue">`
@@ -270,8 +271,9 @@ The following overview is based on Gelzer (1979). It gives the overall structure
 1. Episode (1171–1207) – PDL: `<div type="textpart" subtype="Episode">`
 1. Exodos (1208–1209) – PDL: `<div type="textpart" subtype="Exodus">`
 
-
 ## Literature
 Gelzer, Thomas: Nachträge: Aristophanes. In: RE. Supplement 12 (1979), col. 1392–1569. _([digitisation](https://elexikon.ch/RE/SXII_1393))_    
 Henderson, Jeffrey: Introduction. In: Aristophanes: Acharnians. Knights. Edited and translated by Jeffrey Henderson. Cambridge, MA; London: Harvard University Press 1998 (Loeb Classical Library 178), pp. 1–39.  
 Parker, L. P. E.: The Songs of Aristophanes. Oxford: Clarendon Press 1997.
+
+_written by Julia Jennifer Beine_
