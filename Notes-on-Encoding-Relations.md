@@ -27,3 +27,5 @@ Undirected relations are marked up with the `mutual` attribute:
 The relation label from the table above is given in the `name` attribute.
 
 Nathalie Wiedmer, Janis Pagel, Nils Reiter. 2020. Romeo, Freund des Mercutio: Semi-Automatische Extraktion von Beziehungen zwischen dramatischen Figuren. In: DHd 2020 Spielräume: Digital Humanities zwischen Modellierung und Interpretation. Konferenzabstracts, Paderborn. DOI: [10.5281/zenodo.3666690](http://dx.doi.org/10.5281/zenodo.3666690).
+
+_written by Julia Jennifer Beine_
