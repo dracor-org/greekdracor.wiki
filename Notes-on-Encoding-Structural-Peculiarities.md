@@ -14,3 +14,5 @@ In some plays, the chorus is temporarily split up into semi-choruses. We encode 
 ```
 # Sophocles’ “Ichneutai”
 Note that there is no scene segmentation for Sophocles’ “Ichneutai” due to its fragmentaric state.
+
+_written by Julia Jennifer Beine_
