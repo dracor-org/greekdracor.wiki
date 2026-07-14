@@ -62,3 +62,5 @@
 * vir - man
 * virgo - young girl/woman
 * uxor - wife
+
+_written by Julia Jennifer Beine_
