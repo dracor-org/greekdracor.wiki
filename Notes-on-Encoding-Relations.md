@@ -4,13 +4,14 @@ We encode the following relations:
 
 | Relation label | Directed/Undirected | Description |
 | ----- | ----- | ------ |
-| `parent_of` | directed | one character is a parent of the other |
-| `lover_of` | directed | for an (extramarital) affair |
-| `related_with` | directed | for other family relations (e.g. nieces) |
-| `associated_with` | directed | for other relations or associations (e.g. slaves or nurses) |
+| `parent-of` | directed | one character is a parent of the other |
+| `lover-of` | directed | for an (extramarital) affair |
+| `related-with` | directed | for other family relations (e.g. nieces) |
+| `associated-with` | directed | for other relations or associations (e.g. slaves or nurses) |
 | `siblings` | undirected | characters that have at least one parent in common |
 | `spouses` | undirected | married or engaged characters |
 | `friends` | undirected | characters that are friends |
+| `killer-of` | directed | one character is the killer of the other |
 
 The information is encoded in the `<listPerson>` element within the `<listRelation>` element within the `<particDesc>` element.  
 
