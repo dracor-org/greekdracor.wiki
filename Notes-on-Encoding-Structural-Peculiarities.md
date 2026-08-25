@@ -5,10 +5,10 @@ In some plays, the chorus is temporarily split up into semi-choruses. We encode 
             <name>Χορός</name>
             <name type="variant">Χορός Παρθενών Τραχινίων</name>
           </personGrp>
-          <personGrp xml:id="hemichorion_1" sex="FEMALE" role="semi-chorus" corresp="#choros">
+          <personGrp xml:id="hemichorion_1" sex="FEMALE" role="semichorus" corresp="#choros">
             <name>Ἡμιχόριον 1</name>
           </personGrp>
-          <personGrp xml:id="hemichorion_2" sex="FEMALE" role="semi-chorus" corresp="#choros">
+          <personGrp xml:id="hemichorion_2" sex="FEMALE" role="semichorus" corresp="#choros">
             <name>Ἡμιχόριον 2</name>
           </personGrp>
 ```
