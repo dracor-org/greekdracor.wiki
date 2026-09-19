@@ -4,7 +4,7 @@
 * amicus - male friend
 * ancilla - female slave
 * anus - old woman
-* atheniensis - male Athenian
+* Atheniensis - male Athenian
 * avis - bird
 * canis - dog
 * captiva - female captive
